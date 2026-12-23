@@ -35,4 +35,4 @@ A desktop-based Student Record Management System developed using Java Swing.
 Student records are stored locally in students.csv.
 
 ## Author
-Asmit Bacchas
+Baby Afsheen
